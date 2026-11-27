@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>317 Snow Removal | We Clear the Way</title>
+<meta name="description" content="317 Snow Removal in Fishers, Indiana. Driveway, walkway and front entrance snow clearing.">
+<style>
+:root {
+--navy: #071a33;
+--blue: #65caff;
+--ice: #dff5ff;
+--white: #ffffff;
+--dark: #101c2b;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: #071a33;
+color: white;
+overflow-x: hidden;
+}
+a { text-decoration: none; color: inherit; }
+header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 20px 7%;
+background: rgba(4,15,30,.95);
+position: sticky;
+top: 0;
+z-index: 100;
+border-bottom: 1px solid rgba(101,202,255,.25);
+}
+.logo { font-size: 24px; font-weight: 900; color: white; }
+.logo span { color: var(--blue); }
+nav { display:flex; gap:25px; align-items:center; }
+nav a { font-size:14px; color:#d8e8f5; transition:.2s; }
+nav a:hover { color:var(--blue); }
+.phone-button {
+background: var(--blue);
+color: var(--navy);
+font-weight: bold;
+padding: 12px 18px;
+border-radius: 8px;
+}
+.menu-button { display:none; background:none; border:none;color:white;font-size:26px; }
+.hero {
+min-height: 90vh;
+display:flex;
+align-items:center;
+padding:80px 7%;
+position:relative;
+background:
+linear-gradient(90deg,rgba(4,15,30,.98),rgba(4,15,30,.78),rgba(4,15,30,.3)),
+url('https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=2000&q=85') center/cover;
+}
+.hero-content { max-width:750px; }
+.eyebrow { color:var(--blue); letter-spacing:3px; text-transform:uppercase; font-size:13px;font-weight:bold; }
+.hero h1 { font-size:clamp(44px,7vw,85px); line-height:1.05; margin:20px 0; }
+.hero h1 span { color:var(--blue); }
+.hero p { color:#d5e5f2; font-size:19px; line-height:1.7; max-width:600px; }
+.buttons { display:flex; flex-wrap:wrap; gap:15px; margin-top:30px; }
+.btn {
+display:inline-block;
+padding:15px 22px;
+border-radius:8px;
+font-weight:bold;
+transition:.2s;
+}
+.btn:hover { transform:translateY(-3px); }
+.primary { background:var(--blue); color:var(--navy); }
+.secondary { border:1px solid var(--blue);color:white; }
+.stats {
+display:flex; gap:40px; flex-wrap:wrap; margin-top:45px;
+}
+.stat strong { display:block;font-size:25px;color:var(--blue); }
+.stat small { color:#c7d7e6; }
+section { padding:85px 7%; }
+.section-title { font-size:42px; margin-bottom:15px; }
+.section-sub { color:#b8c9d9; line-height:1.7; max-width:700px; margin-bottom:40px; }
+.services { background:#0b2341; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:22px; }
+.card {
+background:#102c4c;
+border:1px solid rgba(101,202,255,.18);
+border-radius:14px;
+padding:28px;
+transition:.3s;
+}
+.card:hover { transform:translateY(-5px); border-color:var(--blue); }
+.card-icon { font-size:35px;margin-bottom:18px; }
+.card h3 { font-size:22px;margin-bottom:12px; }
+.card p { color:#c4d6e5;line-height:1.7; }
+.pricing { background:#071a33; }
+.price-card { background:#102c4c; padding:30px; border-radius:14px; border:1px solid #234567; }
+.price-card h3 { font-size:24px;margin-bottom:10px; }
+.price { font-size:42px;color:var(--blue);font-weight:900;margin:15px 0; }
+.price small { font-size:15px;color:#c4d6e5;font-weight:normal; }
+.price-card p { color:#c4d6e5;line-height:1.6; }
+.note { margin-top:25px;color:#a8c1d8;font-size:14px; }
+.technology {
+background:linear-gradient(135deg,#0c2947,#061629);
+}
+.tech-layout { display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center; }
+.tech-visual {
+min-height:350px;border-radius:18px;overflow:hidden;
+background:
+linear-gradient(180deg,rgba(7,26,51,.1),rgba(7,26,51,.6)),
+url('https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1200&q=85') center/cover;
+border:1px solid rgba(101,202,255,.4);
+}
+.tech-list { display:grid;gap:20px; }
+.tech-item { border-left:3px solid var(--blue);padding-left:20px; }
+.tech-item h3 { margin-bottom:8px; }
+.tech-item p { color:#c4d6e5;line-height:1.6; }
+.contact { background:#0b2341;text-align:center; }
+.contact-inner { max-width:800px;margin:auto; }
+.contact h2 { font-size:clamp(35px,5vw,55px); margin-bottom:20px; }
+.contact p { color:#c4d6e5;line-height:1.7; }
+footer { background:#041020;padding:35px 7%;text-align:center;color:#a9bfd3; }
+footer strong { color:var(--blue); }
+@media(max-width:800px) {
+nav { display:none; position:absolute; top:75px;left:0;width:100%;background:#041020;padding:25px;flex-direction:column; }
+nav.open { display:flex; }
+.menu-button { display:block; }
+header { padding:18px 5%; }
+.hero { min-height:80vh;padding:65px 5%; }
+section { padding:65px 5%; }
+.tech-layout { grid-template-columns:1fr; }
+.stats { gap:25px; }
+}
+</style>
+</head>
+<body>
