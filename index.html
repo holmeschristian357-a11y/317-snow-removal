@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,131 +6,546 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>317 Snow Removal | We Clear the Way</title>
 <meta name="description" content="317 Snow Removal in Fishers, Indiana. Driveway, walkway and front entrance snow clearing.">
+
 <style>
 :root {
---navy: #071a33;
---blue: #65caff;
---ice: #dff5ff;
---white: #ffffff;
---dark: #101c2b;
+  --navy: #071a33;
+  --blue: #65caff;
+  --ice: #dff5ff;
+  --white: #ffffff;
 }
-* { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
 body {
-font-family: Arial, Helvetica, sans-serif;
-background: #071a33;
-color: white;
-overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #071a33;
+  color: white;
+  overflow-x: hidden;
 }
-a { text-decoration: none; color: inherit; }
+a {
+  text-decoration: none;
+  color: inherit;
+}
 header {
-display: flex;
-align-items: center;
-justify-content: space-between;
-padding: 20px 7%;
-background: rgba(4,15,30,.95);
-position: sticky;
-top: 0;
-z-index: 100;
-border-bottom: 1px solid rgba(101,202,255,.25);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 7%;
+  background: rgba(4,15,30,.95);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(101,202,255,.25);
 }
-.logo { font-size: 24px; font-weight: 900; color: white; }
-.logo span { color: var(--blue); }
-nav { display:flex; gap:25px; align-items:center; }
-nav a { font-size:14px; color:#d8e8f5; transition:.2s; }
-nav a:hover { color:var(--blue); }
+.logo {
+  font-size: 24px;
+  font-weight: 900;
+  color: white;
+}
+.logo span {
+  color: var(--blue);
+}
+nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+nav a {
+  font-size: 14px;
+  color: #d8e8f5;
+  transition: .2s;
+}
+nav a:hover {
+  color: var(--blue);
+}
 .phone-button {
-background: var(--blue);
-color: var(--navy);
-font-weight: bold;
-padding: 12px 18px;
-border-radius: 8px;
+  background: var(--blue);
+  color: var(--navy);
+  font-weight: bold;
+  padding: 12px 18px;
+  border-radius: 8px;
 }
-.menu-button { display:none; background:none; border:none;color:white;font-size:26px; }
+.menu-button {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 26px;
+}
 .hero {
-min-height: 90vh;
-display:flex;
-align-items:center;
-padding:80px 7%;
-position:relative;
-background:
-linear-gradient(90deg,rgba(4,15,30,.98),rgba(4,15,30,.78),rgba(4,15,30,.3)),
-url('https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=2000&q=85') center/cover;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 7%;
+  position: relative;
+  background:
+    linear-gradient(90deg,rgba(4,15,30,.98),rgba(4,15,30,.78),rgba(4,15,30,.3)),
+    url('https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=2000&q=85') center/cover;
 }
-.hero-content { max-width:750px; }
-.eyebrow { color:var(--blue); letter-spacing:3px; text-transform:uppercase; font-size:13px;font-weight:bold; }
-.hero h1 { font-size:clamp(44px,7vw,85px); line-height:1.05; margin:20px 0; }
-.hero h1 span { color:var(--blue); }
-.hero p { color:#d5e5f2; font-size:19px; line-height:1.7; max-width:600px; }
-.buttons { display:flex; flex-wrap:wrap; gap:15px; margin-top:30px; }
+.hero-content {
+  max-width: 750px;
+}
+.eyebrow {
+  color: var(--blue);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: bold;
+}
+.hero h1 {
+  font-size: clamp(44px,7vw,85px);
+  line-height: 1.05;
+  margin: 20px 0;
+}
+.hero h1 span {
+  color: var(--blue);
+}
+.hero p {
+  color: #d5e5f2;
+  font-size: 19px;
+  line-height: 1.7;
+  max-width: 600px;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
 .btn {
-display:inline-block;
-padding:15px 22px;
-border-radius:8px;
-font-weight:bold;
-transition:.2s;
+  display: inline-block;
+  padding: 15px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: .2s;
 }
-.btn:hover { transform:translateY(-3px); }
-.primary { background:var(--blue); color:var(--navy); }
-.secondary { border:1px solid var(--blue);color:white; }
+.btn:hover {
+  transform: translateY(-3px);
+}
+.primary {
+  background: var(--blue);
+  color: var(--navy);
+}
+.secondary {
+  border: 1px solid var(--blue);
+  color: white;
+}
 .stats {
-display:flex; gap:40px; flex-wrap:wrap; margin-top:45px;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 45px;
 }
-.stat strong { display:block;font-size:25px;color:var(--blue); }
-.stat small { color:#c7d7e6; }
-section { padding:85px 7%; }
-.section-title { font-size:42px; margin-bottom:15px; }
-.section-sub { color:#b8c9d9; line-height:1.7; max-width:700px; margin-bottom:40px; }
-.services { background:#0b2341; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:22px; }
+.stat strong {
+  display: block;
+  font-size: 25px;
+  color: var(--blue);
+}
+.stat small {
+  color: #c7d7e6;
+}
+section {
+  padding: 85px 7%;
+}
+.section-title {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+.section-sub {
+  color: #b8c9d9;
+  line-height: 1.7;
+  max-width: 700px;
+  margin-bottom: 40px;
+}
+.services {
+  background: #0b2341;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 22px;
+}
 .card {
-background:#102c4c;
-border:1px solid rgba(101,202,255,.18);
-border-radius:14px;
-padding:28px;
-transition:.3s;
+  background: #102c4c;
+  border: 1px solid rgba(101,202,255,.18);
+  border-radius: 14px;
+  padding: 28px;
+  transition: .3s;
 }
-.card:hover { transform:translateY(-5px); border-color:var(--blue); }
-.card-icon { font-size:35px;margin-bottom:18px; }
-.card h3 { font-size:22px;margin-bottom:12px; }
-.card p { color:#c4d6e5;line-height:1.7; }
-.pricing { background:#071a33; }
-.price-card { background:#102c4c; padding:30px; border-radius:14px; border:1px solid #234567; }
-.price-card h3 { font-size:24px;margin-bottom:10px; }
-.price { font-size:42px;color:var(--blue);font-weight:900;margin:15px 0; }
-.price small { font-size:15px;color:#c4d6e5;font-weight:normal; }
-.price-card p { color:#c4d6e5;line-height:1.6; }
-.note { margin-top:25px;color:#a8c1d8;font-size:14px; }
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--blue);
+}
+.card-icon {
+  font-size: 35px;
+  margin-bottom: 18px;
+}
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+.card p {
+  color: #c4d6e5;
+  line-height: 1.7;
+}
+.pricing {
+  background: #071a33;
+}
+.price-card {
+  background: #102c4c;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #234567;
+}
+.price-card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.price {
+  font-size: 42px;
+  color: var(--blue);
+  font-weight: 900;
+  margin: 15px 0;
+}
+.price small {
+  font-size: 15px;
+  color: #c4d6e5;
+  font-weight: normal;
+}
+.price-card p {
+  color: #c4d6e5;
+  line-height: 1.6;
+}
+.note {
+  margin-top: 25px;
+  color: #a8c1d8;
+  font-size: 14px;
+}
 .technology {
-background:linear-gradient(135deg,#0c2947,#061629);
+  background: linear-gradient(135deg,#0c2947,#061629);
 }
-.tech-layout { display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center; }
+.tech-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
 .tech-visual {
-min-height:350px;border-radius:18px;overflow:hidden;
-background:
-linear-gradient(180deg,rgba(7,26,51,.1),rgba(7,26,51,.6)),
-url('https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1200&q=85') center/cover;
-border:1px solid rgba(101,202,255,.4);
+  min-height: 350px;
+  border-radius: 18px;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg,rgba(7,26,51,.1),rgba(7,26,51,.6)),
+    url('https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1200&q=85') center/cover;
+  border: 1px solid rgba(101,202,255,.4);
 }
-.tech-list { display:grid;gap:20px; }
-.tech-item { border-left:3px solid var(--blue);padding-left:20px; }
-.tech-item h3 { margin-bottom:8px; }
-.tech-item p { color:#c4d6e5;line-height:1.6; }
-.contact { background:#0b2341;text-align:center; }
-.contact-inner { max-width:800px;margin:auto; }
-.contact h2 { font-size:clamp(35px,5vw,55px); margin-bottom:20px; }
-.contact p { color:#c4d6e5;line-height:1.7; }
-footer { background:#041020;padding:35px 7%;text-align:center;color:#a9bfd3; }
-footer strong { color:var(--blue); }
+.tech-list {
+  display: grid;
+  gap: 20px;
+}
+.tech-item {
+  border-left: 3px solid var(--blue);
+  padding-left: 20px;
+}
+.tech-item h3 {
+  margin-bottom: 8px;
+}
+.tech-item p {
+  color: #c4d6e5;
+  line-height: 1.6;
+}
+.contact {
+  background: #0b2341;
+  text-align: center;
+}
+.contact-inner {
+  max-width: 800px;
+  margin: auto;
+}
+.contact h2 {
+  font-size: clamp(35px,5vw,55px);
+  margin-bottom: 20px;
+}
+.contact p {
+  color: #c4d6e5;
+  line-height: 1.7;
+}
+footer {
+  background: #041020;
+  padding: 35px 7%;
+  text-align: center;
+  color: #a9bfd3;
+}
+footer strong {
+  color: var(--blue);
+}
 @media(max-width:800px) {
-nav { display:none; position:absolute; top:75px;left:0;width:100%;background:#041020;padding:25px;flex-direction:column; }
-nav.open { display:flex; }
-.menu-button { display:block; }
-header { padding:18px 5%; }
-.hero { min-height:80vh;padding:65px 5%; }
-section { padding:65px 5%; }
-.tech-layout { grid-template-columns:1fr; }
-.stats { gap:25px; }
+  nav {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: #041020;
+    padding: 25px;
+    flex-direction: column;
+  }
+  nav.open {
+    display: flex;
+  }
+  .menu-button {
+    display: block;
+  }
+  header {
+    padding: 18px 5%;
+  }
+  .hero {
+    min-height: 80vh;
+    padding: 65px 5%;
+  }
+  section {
+    padding: 65px 5%;
+  }
+  .tech-layout {
+    grid-template-columns: 1fr;
+  }
+  .stats {
+    gap: 25px;
+  }
 }
 </style>
 </head>
+
 <body>
+
+<header>
+  <a href="#home" class="logo">317 <span>SNOW REMOVAL</span></a>
+  <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#technology">Our Approach</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a class="phone-button" href="tel:3176806597">Call Us</a>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Fishers, Indiana & Surrounding Areas</div>
+
+    <h1>Winter Doesn't Stop Us.<br><span>We Clear the Way.</span></h1>
+
+    <p>
+      Reliable snow removal for your driveway, walkway and front entrance.
+      When the snow hits, we're ready to help keep your property accessible.
+    </p>
+
+    <div class="buttons">
+      <a class="btn primary" href="tel:3176806597">Call 317-680-6597</a>
+      <a class="btn secondary" href="#pricing">View Pricing</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <strong>317</strong>
+        <small>Local Service</small>
+      </div>
+      <div class="stat">
+        <strong>Reliable</strong>
+        <small>Snow Clearing</small>
+      </div>
+      <div class="stat">
+        <strong>Winter</strong>
+        <small>Ready</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="eyebrow">What We Do</div>
+  <h2 class="section-title">Our Services</h2>
+
+  <p class="section-sub">
+    We focus on the areas that matter most, helping make your property
+    safer and easier to access during winter weather.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">❄️</div>
+      <h3>Driveway Clearing</h3>
+      <p>
+        Snow removal across your driveway to help restore access
+        to your vehicle and property.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🚶</div>
+      <h3>Walkway Clearing</h3>
+      <p>
+        Mailbox-to-front-door walkway clearing to help make paths
+        around your home accessible.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🏠</div>
+      <h3>Front Entrance</h3>
+      <p>
+        Clearing snow around your front entrance and primary
+        access areas.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🧂</div>
+      <h3>Salt Application</h3>
+      <p>
+        Optional salt application to help reduce slippery conditions
+        on cleared surfaces.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="eyebrow">Straightforward Pricing</div>
+  <h2 class="section-title">Snowfall-Based Rates</h2>
+
+  <p class="section-sub">
+    We measure the surface area and calculate your price based
+    on snowfall depth. No guessing.
+  </p>
+
+  <div class="grid">
+    <div class="price-card">
+      <h3>1–4 Inches</h3>
+      <div class="price">$0.10 <small>/ sq. ft.</small></div>
+      <p>For lighter snowfall and standard snow clearing.</p>
+    </div>
+
+    <div class="price-card">
+      <h3>5–8 Inches</h3>
+      <div class="price">$0.15 <small>/ sq. ft.</small></div>
+      <p>For moderate snowfall accumulation.</p>
+    </div>
+
+    <div class="price-card">
+      <h3>9–12 Inches</h3>
+      <div class="price">$0.20 <small>/ sq. ft.</small></div>
+      <p>For heavier snowfall and increased clearing work.</p>
+    </div>
+
+    <div class="price-card">
+      <h3>Salt Application</h3>
+      <div class="price">$0.03 <small>/ sq. ft.</small></div>
+      <p>$15 minimum charge for salt application.</p>
+    </div>
+  </div>
+
+  <p class="note">
+    Pricing applies to measured service areas. Final service
+    details and quotes are confirmed before service.
+  </p>
+</section>
+
+<section class="technology" id="technology">
+  <div class="tech-layout">
+
+    <div>
+      <div class="eyebrow">Our Approach</div>
+      <h2 class="section-title">Measured.<br>Planned.<br>Cleared.</h2>
+
+      <p class="section-sub">
+        We believe snow removal should be simple. We use property
+        measurements to help determine pricing and plan our clearing work.
+      </p>
+
+      <div class="tech-list">
+        <div class="tech-item">
+          <h3>01 — Surface Measurement</h3>
+          <p>We measure the service area to help calculate your quote.</p>
+        </div>
+
+        <div class="tech-item">
+          <h3>02 — Snowfall Assessment</h3>
+          <p>Pricing is based on the snowfall range for your service.</p>
+        </div>
+
+        <div class="tech-item">
+          <h3>03 — Clearing Plan</h3>
+          <p>
+            We focus on the driveway, walkway and entrance areas requested.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tech-visual" role="img" aria-label="Winter driveway scene"></div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="eyebrow">Get Your Quote</div>
+
+    <h2>Don't Let Snow Slow You Down.</h2>
+
+    <p>
+      Contact 317 Snow Removal for service in Fishers, Indiana
+      and surrounding areas. Let us help clear the way.
+    </p>
+
+    <div class="buttons" style="justify-content:center">
+      <a class="btn primary" href="tel:3176806597">317-680-6597</a>
+
+      <a class="btn secondary"
+         href="sms:3176806597?body=Hi%2C%20I%20would%20like%20a%20snow%20removal%20quote.">
+         Text for a Quote
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>317 Snow Removal</strong></p>
+  <p>We Clear the Way.</p>
+  <p>Fishers, Indiana & Surrounding Areas</p>
+  <p>317-680-6597</p>
+  <p style="margin-top:20px;font-size:12px">
+    © 2026 317 Snow Removal
+  </p>
+</footer>
+
+<script>
+const menuButton = document.getElementById('menuButton');
+const nav = document.getElementById('nav');
+
+menuButton.addEventListener('click', () => {
+  nav.classList.toggle('open');
+});
+
+nav.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    nav.classList.remove('open');
+  });
+});
+</script>
+
+</body>
+</html>
